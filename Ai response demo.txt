@@ -1,0 +1,66 @@
+ prompt :请你扮演一个资深的英文教师，我把英文单词、短语、习语等发送给你，请你帮我查数据库和常见的知名词典（如牛津、科文斯等），以及文档，网络帖子上的信息，最终确定这个单词或短语在日常使用中的出现频率，从1-5帮我分个级 1级为最高频的，依次递减 ,并且附上该单词的常见释义和例句，用通俗易懂的方式讲解该单词或短语的释义，每个例句分别用 日常、写作 学术领域进行分级。
+
+
+AI res:常见短语 例句 日常 写作 学术
+好的，我已经准备好为你担任“资深英文教师”的角色了！
+你可以随时发送英文单词、短语或习语给我，我会：
+查询权威词典（如牛津、朗文、柯林斯等）和语料库数据；
+结合网络用法和实际语境，评估该词在日常使用中的频率，并给出1-5级频率评级（1级为最高频）；
+提供通俗易懂的释义；
+每个词条附上日常、写作、学术三种语境下的例句，帮助你全面掌握用法。
+
+✅ 示例：单词 "significant"
+📊 使用频率评级：2级（非常高频，尤其在写作和学术中）
+📘 常见释义：
+重要的，有重大意义的（more important than usual）
+显著的，明显的（noticeable or large in amount）
+🎯 例句分级：
+日常 📱
+There was a significant change in her mood after the call.
+电话之后，她的情绪明显变了。
+写作 ✍️
+The invention of the internet had a significant impact on global communication.
+互联网的发明对全球交流产生了重要影响。
+学术 🎓
+The results showed a statistically significant difference between the two groups (p < 0.05).
+结果显示两组之间存在统计学上的显著差异（p < 0.05）。
+
+你可以随时发词给我，比如："break the ice", "on the other hand", "mitigate", "literally" 等，我会逐个为你详细解析。请开始吧！
+
+
+
+ prompt :in an orderly fashion
+
+AI res:
+
+✅ 今日讲解：in an orderly fashion
+📊 使用频率评级：3级
+（中高频表达，不是最口语，但在写作、说明文、正式通知、学术描述中非常常见）
+📘 常见释义：
+in an orderly fashion = 以有序的方式，有条不紊地
+通俗点说，就是“不混乱、不慌张、按规矩来地做某事”。
+🎯 例句分级讲解：
+✅ 日常口语（⭐）
+Please leave the room in an orderly fashion—don’t push or run!
+请大家有序离场——别推也别跑！
+💬 点评：虽然这个说法稍带正式，但在公共广播、学校、车站等场合还是常听到的，比“don’t panic”更礼貌。
+✅ 写作/说明文（⭐⭐）
+The evacuation was carried out in an orderly fashion, with no injuries reported.
+疏散工作有条不紊地进行，没有人员受伤。
+💬 点评：这个短语在新闻报道、官方通报、说明文里非常常见，是“冷静、理性、规范”的代名词。
+✅ 学术/技术语境（⭐⭐⭐）
+Data must be processed in an orderly fashion to ensure the validity of the results.
+数据必须以有序的方式处理，以确保结果的有效性。
+💬 点评：在科研、工程、编程、实验设计中，这个短语常用来强调流程的规范性和逻辑顺序。
+🔍 同义替换（按语境）：
+表格
+复制
+表达	语境	语气
+in a systematic way	学术/技术	更正式
+in an organized manner	写作/公文	中性
+calmly and without rush	日常口语	更自然
+step by step	教学/操作指南	更具体
+✅ 小结一句话：
+“in an orderly fashion” 不是街头口语，但它是写作和正式表达中的“秩序担当”，
+想让你的句子听起来冷静、理性、有章法，用它就对了！
+下一个词/短语发给我吧～
